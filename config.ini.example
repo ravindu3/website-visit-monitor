@@ -1,0 +1,5 @@
+[database]
+host = localhost
+user = tracker_user
+password = "your_secure_password_here"
+name = productivity_tracker

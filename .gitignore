@@ -1,0 +1,9 @@
+# Ignore local database configurations containing real passwords
+config.ini
+dashboard/config.ini
+backend/config.ini
+
+# Ignore temporary system or python files
+__pycache__/
+*.pyc
+.DS_Store
